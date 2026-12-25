@@ -1,0 +1,5 @@
+id,nombre,email,sitio_web,edad
+1,Ana Gomez,ana@ejemplo.com,https://ejemplo.com,29
+2, Luis Perez ,luis-invalido,ejemplo.org,150
+1,ana gomez,ana@ejemplo.com,https://ejemplo.com,29
+3,,maria@ejemplo.com,https://sitio.cr,34
